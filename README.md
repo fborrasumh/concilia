@@ -1,6 +1,6 @@
 # ConcilIA — Consejo de Consciencia
 
-Aplicación web de un solo fichero que reproduce, sobre la API de OpenAI, la arquitectura de
+Aplicación web de un solo fichero que reproduce, con la IA que elijas (OpenAI, Gemini o Claude), la arquitectura de
 deliberación multiperspectiva del skill [`consciousness-council`](https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/consciousness-council)
 (AHK Strategies, licencia MIT).
 
@@ -43,9 +43,9 @@ El proceso tiene tres fases:
 
 ## Uso
 
-Abre la app, pega tu clave de OpenAI en «Claves API» y convoca. La clave se guarda solo en
+Abre la app, pega tu clave de OpenAI, Gemini o Claude en los ajustes de IA y convoca. La clave se guarda solo en
 el `localStorage` del navegador y las llamadas van directamente de tu equipo a la API; no
-hay servidor intermedio. Modelo por defecto: `gpt-6-luna` (temperatura 1). Las sesiones se guardan en
+hay servidor intermedio. Las sesiones se guardan en
 IndexedDB y se pueden exportar a Markdown o JSON.
 
 ## Créditos
@@ -53,6 +53,14 @@ IndexedDB y se pueden exportar a Markdown o JSON.
 Arquitectura del consejo basada en el skill `consciousness-council` de AHK Strategies
 (MIT). Implementación web: Fernando Borrás Rocher, Universidad Miguel Hernández de Elche.
 Parte del catálogo [Herramientas IA para la academia](https://fborrasumh.github.io/ia/).
+
+## Novedades de esta versión
+
+- Tres idiomas: español, inglés y portugués.
+- Tres proveedores de IA: OpenAI, Gemini y Claude.
+- Aviso previo al envío, con los datos personales detectados enmascarados.
+- El código recalcula el CQS y marca las citas [Fn] que no corresponden a ninguna fuente.
+- Un ejemplo completo que funciona sin clave.
 
 ## Licencia
 
